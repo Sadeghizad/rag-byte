@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chat</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Chat with Document</h1>
+        <div id="chat-box" class="chat-box"></div>
+        <div class="chat-input">
+            <input id="question" type="text" placeholder="Ask a question..." onkeypress="if(event.key === 'Enter') sendQuestion()"/>
+            <button class="btn-primary" onclick="sendQuestion()">Send</button>
+        </div>
+    </div>
+
+    <script>
+        const docId = "{{ doc_id }}";
+        window.INITIAL_MESSAGES = {{ messages | tojson if messages else '[]' }};
+    </script>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+
+# Project-specific data
+storage/uploads/*
+storage/normalized/*
+!storage/uploads/.gitkeep
+!storage/normalized/.gitkeep
+
+vector_db/*
+!vector_db/.gitkeep
+
+instance/*
+!instance/.gitkeep

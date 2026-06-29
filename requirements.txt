@@ -1,0 +1,5 @@
+Flask>=3,<4
+python-dotenv>=1,<2
+pydantic>=2,<3
+requests>=2,<3
+chromadb>=1.5,<2
